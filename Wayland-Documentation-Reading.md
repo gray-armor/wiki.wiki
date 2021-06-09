@@ -1,0 +1,10 @@
+# Chapter 2
+https://wayland.freedesktop.org/docs/html/ch02.html
+
+## Embedding Compositor
+
+このような記述があった。
+
+> X11 lets clients embed windows from other clients, or lets clients copy pixmap contents rendered by another client into their window. 
+
+Waylandの代わりにこの機能を使う手もあるかもしれないと思った。
