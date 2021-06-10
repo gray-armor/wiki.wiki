@@ -14,3 +14,9 @@
 - windowsで試し中（デュアルディスプレイが可能な環境じゃないとセットアップできない）
 - motion trackerとcontrollerが揃ってないとそもそもsetupができなかったので後日研究室で探して再度試す。
 <img width=500 src="https://gyazo.com/9c639940adcf32bc2891cced100b812b/raw" />
+
+# HMD名
+## デバイス分類
+etc. standalone, 
+## 対応ホスト環境, 推奨環境
+## 開発企業
