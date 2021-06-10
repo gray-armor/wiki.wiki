@@ -1,6 +1,6 @@
 # Oculus Rift DK2
 - Windows, Ubuntu, Mac諸々で試したけど動かない
-  - 要求するグラフィックボードの水準が高いのでMacbookでは動かせなさそう
+  - 要求するグラフィックボードの水準が高いので物理的にMacbookでは動かせなさそう
   - 唯一動きそうな [Oculus SDK for Windows 1.8.0](https://developer.oculus.com/downloads/package/oculus-sdk-for-windows/1.8.0/)でもサンプルコードの `.exe` ファイルを実行するがHMDには何も描画されず。
     - 上記の起動の仕方が間違っている可能性があるので後ほど試す
   - ただPC側がdual displayとしての認識はしてたのでsdkなどを使わない別の手段で適切な設定をすれば動く可能性はあるが茨の道なので一旦保留
