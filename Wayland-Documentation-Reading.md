@@ -12,11 +12,13 @@ Waylandの代わりにこの機能を使う手もあるかもしれないと思�
 --> Chapter3を見てやっぱりダメだとわかった。
 
 # Chapter 3
+https://wayland.freedesktop.org/docs/html/ch03.html
 
 WaylandのコンポジッタがどうWayland clientからPixmapを含むbufferへのポインタをもらえるのか、大まかにわかる。
 XWaylandを使ってXClientが描画したデータをもらうときもそれ以外の時と同じようにwl_bufferから描画情報を取得できそうな気がする内容だった
 
 # Chapter 4. Wayland Protocol and Model of Operation
+https://wayland.freedesktop.org/docs/html/ch04.html
 
 ## Basic Principles
 
