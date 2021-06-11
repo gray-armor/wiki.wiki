@@ -16,8 +16,8 @@ Waylandの代わりにこの機能を使う手もあるかもしれないと思�
 WaylandのコンポジッタがどうWayland clientからPixmapを含むbufferへのポインタをもらえるのか、大まかにわかる。
 XWaylandを使ってXClientが描画したデータをもらうときもそれ以外の時と同じようにwl_bufferから描画情報を取得できそうな気がする内容だった
 
-# Chapter 4
+# Chapter 4. Wayland Protocol and Model of Operation
 
 ## Basic Principles
 
-Client と Server間の通信に関するBasic Principleだった
+主に Client と Server間の通信に関するBasic Principleだった
