@@ -3,6 +3,7 @@
 - windowsで試し中（デュアルディスプレイが可能な環境じゃないとセットアップできない）
 - motion trackerとcontrollerが揃ってないとそもそもsetupができなかったので後日研究室で探して再度試す。
 <img width=500 src="https://gyazo.com/9c639940adcf32bc2891cced100b812b/raw" />
+
 <img src="https://gyazo.com/a1e042510d6c5cc8b416b42a74aaaf35/raw" />
 
 # Oculus Rift DK2
