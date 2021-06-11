@@ -2,6 +2,7 @@
 - https://www.vive.com/setup/
 - windowsで試し中（デュアルディスプレイが可能な環境じゃないとセットアップできない）
 - motion trackerとcontrollerが揃ってないとそもそもsetupができなかったので後日研究室で探して再度試す。-> motion trackerとcontroller用意したら描画できた！
+- C++のコード経由でHTC Viveに空間を描画していく
 <img width=500 src="https://gyazo.com/9c639940adcf32bc2891cced100b812b/raw" />
 
 <img src="https://user-images.githubusercontent.com/32413673/121644517-0de33580-cace-11eb-991c-1cc111c14338.png" />
