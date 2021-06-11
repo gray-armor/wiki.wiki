@@ -1,3 +1,10 @@
+# HTC VIVE(無印)
+- https://www.vive.com/setup/
+- windowsで試し中（デュアルディスプレイが可能な環境じゃないとセットアップできない）
+- motion trackerとcontrollerが揃ってないとそもそもsetupができなかったので後日研究室で探して再度試す。
+<img width=500 src="https://gyazo.com/9c639940adcf32bc2891cced100b812b/raw" />
+<img src="https://gyazo.com/a1e042510d6c5cc8b416b42a74aaaf35/raw" />
+
 # Oculus Rift DK2
 - Windows, Ubuntu, Mac諸々で試したけど動かない
   - 要求するグラフィックボードの水準が高いので物理的にMacbookでは動かせなさそう
@@ -9,12 +16,6 @@
 - Forrest, 2014の論文ではOculus Rift DK1(か2?)が使われていたのでForrestのコードを動かす意味でも動かせるようにしておきたい。
 
 <img width=500 src="https://user-images.githubusercontent.com/32413673/121523301-06ba1a00-ca31-11eb-95cf-d38f29d4507e.JPG" />
-
-# HTC VIVE(無印)
-- https://www.vive.com/setup/
-- windowsで試し中（デュアルディスプレイが可能な環境じゃないとセットアップできない）
-- motion trackerとcontrollerが揃ってないとそもそもsetupができなかったので後日研究室で探して再度試す。
-<img width=500 src="https://gyazo.com/9c639940adcf32bc2891cced100b812b/raw" />
 
 # iPhone as HMD
 - TODO
