@@ -4,7 +4,7 @@
 - motion trackerとcontrollerが揃ってないとそもそもsetupができなかったので後日研究室で探して再度試す。
 <img width=500 src="https://gyazo.com/9c639940adcf32bc2891cced100b812b/raw" />
 
-<img width=500 src="https://gyazo.com/a1e042510d6c5cc8b416b42a74aaaf35/raw" />
+<img width=500 src="https://user-images.githubusercontent.com/32413673/121644517-0de33580-cace-11eb-991c-1cc111c14338.png" />
 
 # Oculus Rift DK2
 - Windows, Ubuntu, Mac諸々で試したけど動かない
