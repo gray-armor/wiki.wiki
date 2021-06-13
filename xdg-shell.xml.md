@@ -1,3 +1,7 @@
+WaylandにおけるServer Client間の通信の中でも、Windowマネージメントに関わる部分。
+
+Waylandを使う場合、ここの内容にZ11も制約を受けると考えられる。
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <protocol name="xdg_shell">
