@@ -2,9 +2,8 @@ WaylandにおけるServer Client間の通信の中でも、Windowマネージメ
 
 Waylandを使う場合、ここの内容にZ11も制約を受けると考えられる。
 
-request が client => server のプロトコル
-
-event   が server => client のプロトコル
+- request が client => server のプロトコル
+- event   が server => client のプロトコル
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
