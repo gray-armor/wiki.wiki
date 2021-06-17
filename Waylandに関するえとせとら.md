@@ -1,6 +1,7 @@
-[[xdg-shell.xml]]
-[[wayland.xml]]
-[[Weston-Communication-Example]]
+### Hot links
+- [[xdg-shell.xml]]
+- [[wayland.xml]]
+- [[Weston-Communication-Example]]
 
 ### 木内のメモ用
 
