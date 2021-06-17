@@ -1,3 +1,7 @@
+[[xdg-shell.xml]]
+[[wayland.xml]]
+[[Weston-Communication-Example]]
+
 ### 木内のメモ用
 
 読んで理解できるように書くつもりはあまりないのでご容赦を。
