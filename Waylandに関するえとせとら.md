@@ -1,4 +1,5 @@
 ### Hot links
+- [[Wayland-Interfaces]]
 - [[xdg-shell.xml]]
 - [[wayland.xml]]
 - [[Weston-Communication-Example]]
