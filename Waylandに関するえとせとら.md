@@ -1,7 +1,18 @@
 ### Hot links
+- [[Wayland-Interfaces]]
 - [[xdg-shell.xml]]
 - [[wayland.xml]]
 - [[Weston-Communication-Example]]
+
+### Q&A
+
+- #### クライアントからのshared memoryをどのタイミングで扱えば良いか
+
+[[wl_surface-Wayland-Interface]] こいつの`attach`とかのdescriptionを読むとよい。
+
+shared memoryへの実際のアクセスに関してはこちらも見る。
+
+https://wayland.freedesktop.org/docs/html/apc.html#Server-structwl__shm__buffer
 
 ### 木内のメモ用
 
@@ -15,3 +26,5 @@
 #### x_waylandをクライアントとして走らせるためにServer側で用意しないといけないGlobal Object達
 
 https://gitlab.freedesktop.org/xorg/xserver/-/blob/master/hw/xwayland/xwayland-screen.c#L360
+
+こいつらはグローバルObjectであって、その他のInterfaceもいっぱい実装しなきゃ
