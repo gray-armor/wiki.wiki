@@ -1,3 +1,4 @@
+```log
 [1602234.187]  -> wl_display@1.get_registry(new id wl_registry@2)
 [1602234.208]  -> wl_display@1.sync(new id wl_callback@3)
 [1602234.288] wl_display@1.delete_id(3)
@@ -161,3 +162,4 @@
 [1612957.139] wl_buffer@22.release()
 [1612959.734] wl_display@1.delete_id(25)
 [1612959.747] wl_callback@25.done(1119039996)
+```
