@@ -3,6 +3,7 @@
 - [[xdg-shell.xml]]
 - [[wayland.xml]]
 - [[Weston-Communication-Example]]
+- [[Weston-Communication-Example2]]
 
 ### Q&A
 
