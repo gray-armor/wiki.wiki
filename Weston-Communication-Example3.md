@@ -121,11 +121,13 @@
 [1610076.971] wl_pointer@18.frame()
 [1610093.880] wl_pointer@18.motion(1119037117, 103.382812, 190.902344)
 [1610093.937] wl_pointer@18.frame()
+# ここで左クリック
 [1610689.356] xdg_wm_base@9.ping(1119037725)
 [1610689.410]  -> xdg_wm_base@9.pong(1119037725)
 [1610689.433] wl_pointer@18.button(962, 1119037725, 272, 1)
 [1610689.501]  -> xdg_toplevel@17.move(wl_seat@11, 962)
 [1610689.531] wl_pointer@18.frame()
+# xdg_toplevel#moveに反応してると思われる。ドラッグ状態の時にはpointer/keyboardともにleaveしてCompositorに動作を任せる。
 [1610691.830] wl_keyboard@19.leave(963, wl_surface@15)
 [1610691.894] wl_pointer@18.leave(964, wl_surface@15)
 [1610692.027] wl_pointer@18.frame()
