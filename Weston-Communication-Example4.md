@@ -1,3 +1,5 @@
+Xwayland (client)
+
 ```log
 [3951322.323]  -> wl_display@1.get_registry(new id wl_registry@2)
 [3951322.339]  -> wl_display@1.sync(new id wl_callback@3)
