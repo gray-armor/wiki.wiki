@@ -1,6 +1,6 @@
 ### 近いプロダクトは？
 
-- Simula VR: WIP
+- Simula VR
 
 - [Motorcar](https://github.com/evil0sheep/motorcar)
 
