@@ -149,6 +149,9 @@ Weston flower move requestの様子
 [3730261.556] wl_keyboard@19.leave(290, wl_surface@15)
 [3730261.588] wl_pointer@18.leave(291, wl_surface@15)
 [3730261.596] wl_pointer@18.frame()
+
+// ここでDrag
+
 [3731781.048] wl_keyboard@19.modifiers(292, 0, 0, 16, 0)
 [3731781.082] wl_keyboard@19.enter(292, wl_surface@15, array[0])
 [3731781.126] wl_data_device@12.selection(nil)
