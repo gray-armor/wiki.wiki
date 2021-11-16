@@ -2,6 +2,7 @@ Chromeの画像検索からChromeのGoogleスライドにドラッグアンド�
 
 - 画像名: `_HPサブ.jpg`
 - wl_surface@38 から wl_surface@22 へドラッグアンドドロップ
+- receiveやsendがないのはおそらく同一Clientだから
 ```
 [1369814.701] wl_data_device_manager@10.create_data_source(new id wl_data_source@41)
 [1369814.711] wl_data_source@41.offer("text/x-moz-url")
